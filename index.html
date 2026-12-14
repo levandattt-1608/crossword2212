@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vietnam People's Army Day (22/12) — Crossword Puzzle</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="toolbar no-print">
+    <div class="toolbar-inner">
+      <div class="brand">
+        <span class="star-badge">★</span>
+        <span>22/12 English Club Crossword</span>
+      </div>
+      <div class="set-selector" id="setSelector" role="tablist" aria-label="Puzzle Sets"></div>
+      <div class="toolbar-actions">
+        <button id="toggleViBtn" class="btn btn-ghost" title="Show/hide Vietnamese hints">🇻🇳 Hints: OFF</button>
+        <button id="modeToggleBtn" class="btn btn-secondary">📄 Answer Key: OFF</button>
+        <button id="printBtn" class="btn btn-primary">🖨️ Print Worksheet</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="page-wrapper">
+    <article class="worksheet" id="worksheet">
+      <!-- Corner Olive & Star Decorations -->
+      <div class="corner corner-tl" aria-hidden="true">★ 🌿</div>
+      <div class="corner corner-tr" aria-hidden="true">🌿 ★</div>
+      <div class="corner corner-bl" aria-hidden="true">★ 🌿</div>
+      <div class="corner corner-br" aria-hidden="true">🌿 ★</div>
+
+      <header class="worksheet-header">
+        <div class="student-fields">
+          <div class="field-line">Name: <span></span></div>
+          <div class="field-line">Date: <span></span></div>
+        </div>
+        <h1 class="main-title">VIETNAM PEOPLE'S ARMY DAY <span>(22/12)</span></h1>
+        <p class="sub-title" id="subTitle">CROSSWORD PUZZLE — SET 1: BASIC VOCABULARY</p>
+      </header>
+
+      <section class="puzzle-body">
+        <div class="clues-panel" id="cluesPanel"></div>
+        <div class="grid-panel">
+          <div class="grid-scroll">
+            <div class="crossword-grid" id="crosswordGrid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="secret-section">
+        <div class="secret-box">
+          <div class="secret-icon" aria-hidden="true">🎖️</div>
+          <div class="secret-content">
+            <div class="secret-label">SECRET KEYWORD:</div>
+            <div class="secret-slots" id="secretSlots"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="controls-bar no-print">
+        <div class="controls-left">
+          <button id="checkBtn" class="btn btn-primary">✔ Check Answers</button>
+          <button id="hintBtn" class="btn btn-secondary">💡 Hint 1 Letter</button>
+          <button id="clearBtn" class="btn btn-ghost">↺ Reset</button>
+        </div>
+        <div class="status-msg" id="statusMsg" aria-live="polite"></div>
+      </footer>
+    </article>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
