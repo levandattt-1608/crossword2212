@@ -1,7 +1,7 @@
 const PUZZLE_SETS = [
   {
     id: "set1",
-    tabLabel: "Set 1: Basic (MEDAL)",
+    tabLabel: "Set 1: Basic",
     title: "SET 1: BASIC VOCABULARY",
     secretKeyword: "MEDAL",
     secretIcon: "🎖️",
@@ -45,7 +45,7 @@ const PUZZLE_SETS = [
   },
   {
     id: "set2",
-    tabLabel: "Set 2: Spirit (BRAVE)",
+    tabLabel: "Set 2: Spirit",
     title: "SET 2: SPIRIT & VALUES",
     secretKeyword: "BRAVE",
     secretIcon: "🦁",
@@ -89,7 +89,7 @@ const PUZZLE_SETS = [
   },
   {
     id: "set3",
-    tabLabel: "Set 3: Symbols (GLORY)",
+    tabLabel: "Set 3: Symbols",
     title: "SET 3: SYMBOLS & PRIDE",
     secretKeyword: "GLORY",
     secretIcon: "🏆",
@@ -133,7 +133,7 @@ const PUZZLE_SETS = [
   },
   {
     id: "set4",
-    tabLabel: "Set 4: History (NATION)",
+    tabLabel: "Set 4: History",
     title: "SET 4: HISTORY & NATION",
     secretKeyword: "NATION",
     secretIcon: "🌏",
@@ -184,7 +184,7 @@ const PUZZLE_SETS = [
   },
   {
     id: "set5",
-    tabLabel: "Set 5: Daily Life (HONOR)",
+    tabLabel: "Set 5: Daily Life",
     title: "SET 5: SOLDIER'S DAILY LIFE",
     secretKeyword: "HONOR",
     secretIcon: "🌟",
@@ -228,7 +228,7 @@ const PUZZLE_SETS = [
   },
   {
     id: "set6",
-    tabLabel: "Set 6: Celebration (THANKS)",
+    tabLabel: "Set 6: Celebration",
     title: "SET 6: CELEBRATION & GRATITUDE",
     secretKeyword: "THANKS",
     secretIcon: "💐",
